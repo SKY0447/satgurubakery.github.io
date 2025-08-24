@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cake Heaven & Bakery - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .hero-pattern {
+            background: linear-gradient(135deg, rgba(255,249,237,0.9) 0%, rgba(255,243,224,0.9) 100%);
+        }
+        
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="bg-amber-50">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <div class="w-12 h-12 bg-amber-400 rounded-full flex items-center justify-center mr-3">
+                        <i class="fas fa-birthday-cake text-white text-xl"></i>
+                    </div>
+                    <h1 class="text-2xl font-bold text-amber-800">Cake Heaven & Bakery</h1>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-amber-800 hover:text-amber-600 font-medium">Home</a>
+                    <a href="products.html" class="text-amber-800 hover:text-amber-600 font-medium">Products</a>
+                    <a href="about.html" class="text-amber-800 hover:text-amber-600 font-medium">About</a>
+                    <a href="contact.html" class="text-amber-800 hover:text-amber-600 font-medium">Contact</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <a href="products.html" class="bg-amber-500 hover:bg-amber-600 text-white px-6 py-2 rounded-full font-medium transition duration-300">
+                        <i class="fas fa-shopping-cart mr-2"></i>Order Now
+                    </a>
+                    <button class="md:hidden text-amber-800">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-pattern py-20">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h2 class="text-4xl md:text-6xl font-bold text-amber-800 mb-6">
+                        Fresh Baked <span class="text-amber-500">Delights</span> Everyday
+                    </h2>
+                    <p class="text-amber-700 text-lg mb-8">
+                        Discover the perfect blend of flavor and creativity in our handcrafted cakes, premium dairy products, and stunning birthday decorations.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="products.html" class="bg-amber-500 hover:bg-amber-600 text-white px-8 py-3 rounded-full font-medium transition duration-300">
+                            Explore Menu
+                        </a>
+                        <a href="contact.html" class="border-2 border-amber-500 text-amber-500 hover:bg-amber-500 hover:text-white px-8 py-3 rounded-full font-medium transition duration-300">
+                            Order Custom Cake
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative">
+                        <div class="w-80 h-80 bg-white rounded-full shadow-xl overflow-hidden floating">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3d4792b8-831f-4711-b90a-6806d3a67791.png" alt="Artisanal birthday cake with multiple tiers, fresh cream frosting, edible flowers, and decorative piping on a cake stand" class="w-full h-full object-cover" />
+                        </div>
+                        <div class="absolute -bottom-4 -left-4 bg-white p-4 rounded-lg shadow-lg">
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mr-3">
+                                    <i class="fas fa-star text-amber-500"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-amber-800">4.9/5 Rating</p>
+                                    <p class="text-sm text-amber-600">500+ Happy Customers</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features (kept on home for quick overview) -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-leaf text-amber-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-amber-800 mb-2">Fresh Ingredients</h3>
+                    <p class="text-amber-600">We use only the finest, locally sourced ingredients for all our products.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-truck text-amber-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-amber-800 mb-2">Free Delivery</h3>
+                    <p class="text-amber-600">Enjoy free delivery on orders above $50 within the city limits.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-gift text-amber-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-amber-800 mb-2">Custom Orders</h3>
+                    <p class="text-amber-600">We specialize in custom cakes and personalized decoration packages.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-amber-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-amber-500 rounded-full flex items-center justify-center mr-3">
+                            <i class="fas fa-birthday-cake text-white text-xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold">Cake Heaven & Bakery</h3>
+                    </div>
+                    <p class="text-amber-200 mb-6">Creating sweet memories since 2012 with our handcrafted cakes, premium dairy, and beautiful decorations.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-amber-700 hover:bg-amber-600 rounded-full flex items-center justify-center transition duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-amber-700 hover:bg-amber-600 rounded-full flex items-center justify-center transition duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-amber-700 hover:bg-amber-600 rounded-full flex items-center justify-center transition duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-amber-200 hover:text-white transition duration-300">Home</a></li>
+                        <li><a href="products.html" class="text-amber-200 hover:text-white transition duration-300">Products</a></li>
+                        <li><a href="about.html" class="text-amber-200 hover:text-white transition duration-300">About Us</a></li>
+                        <li><a href="contact.html" class="text-amber-200 hover:text-white transition duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Products</h4>
+                    <ul class="space-y-3">
+                        <li><a href="products.html#cakes" class="text-amber-200 hover:text-white transition duration-300">Birthday Cakes</a></li>
+                        <li><a href="products.html#cakes" class="text-amber-200 hover:text-white transition duration-300">Wedding Cakes</a></li>
+                        <li><a href="products.html#dairy" class="text-amber-200 hover:text-white transition duration-300">Dairy Products</a></li>
+                        <li><a href="products.html#decorations" class="text-amber-200 hover:text-white transition duration-300">Decorations</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Newsletter</h4>
+                    <p class="text-amber-200 mb-4">Subscribe to get updates on new products and special offers!</p>
+                    <div class="flex">
+                        <input type="email" placeholder="Your Email" class="flex-1 px-4 py-2 rounded-l-lg bg-amber-700 border border-amber-600 focus:outline-none">
+                        <button class="bg-amber-500 hover:bg-amber-400 px-4 py-2 rounded-r-lg transition duration-300">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-amber-700 mt-12 pt-8 text-center">
+                <p class="text-amber-200">© 2024 Cake Heaven & Bakery. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
